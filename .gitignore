@@ -1,0 +1,140 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Node
+node_modules/
+.nuxt/
+.output/
+dist/
+
+# Environment
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# --- Python / Build ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.build/
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# --- Virtual env / tools ---
+.venv/
+*.venv/
+*.env/
+.env/
+env/
+venv/
+.python-eggs/
+.python_cache/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+.pyre/
+.pytest_cache/
+.coverage*
+.cache/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Env & secrets ---
+# ignore all .env files but keep the example one
+*.env
+.env.*
+!.env.example
+!example .env
+
+# --- Data (keep folder, ignore contents) ---
+/data/*
+!/data/.gitkeep
+# or, if you prefer to keep a README instead of .gitkeep:
+# !/data/README.md
+
+# --- Logs / runtime ---
+logs/
+*.log
+*.pid
+*.sqlite3
+instance/
+tmp/
+*.tmp
+
+# --- VSCode test outputs / coverage tools ---
+coverage.xml
+pytestdebug.log
+
+# --- Poetry / PDM (keep lockfiles for reproducibility) ---
+poetry.lock 
+pdm.lock 
+
+# --- Node bits if any front-end sneaks in ---
+node_modules/
+requirements.txt
+
+
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+*.json
+
+*.ipynb
